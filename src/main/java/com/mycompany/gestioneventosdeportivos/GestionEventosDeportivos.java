@@ -169,7 +169,7 @@ public class GestionEventosDeportivos {
             String opcion;
             opcion = JOptionPane.showInputDialog(null, """
                                                        CLASIFICACION
-                                                       1. Ver clasificacin
+                                                       1. Ver clasificacion
                                                        2. Modificar clasificacion
                                                        3. Volver al menu principal""");
 
